@@ -44,5 +44,10 @@
   },
   "allowScripts": {
     "esbuild@0.28.2": true
+  },
+  "overrides": {
+    "engine.io-client": {
+      "ws": "^8.23.0"
+    }
   }
 }
